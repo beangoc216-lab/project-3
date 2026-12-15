@@ -1,0 +1,878 @@
+/* =====================================================
+   VIVA CLAYWORKS — style.css
+   Colours (from the Style Tile):
+   cream  #FBF5EC   bisque #F1E7D9   kiln  #2A211B
+   stone  #D9CDBE   clay / muted text #6F6258
+   ===================================================== */
+
+
+/* -------- GLOBAL -------- */
+
+body {
+	font-family: "Be Vietnam Pro", sans-serif;
+	color: #2A211B; /* kiln */
+	background-color: #FBF5EC; /* cream */
+}
+
+.page-wrapper {
+	overflow: hidden;
+}
+
+img {
+	display: block;
+	max-width: 100%;
+}
+
+a {
+	color: inherit;
+}
+
+
+
+/* -------- TYPE STYLES -------- */
+
+h1,
+.h1 {
+	font-size: 55px;
+	line-height: 1.13;
+	font-weight: 500;
+	letter-spacing: -0.04em;
+	margin: 0 0 24px 0;
+}
+
+h2,
+.h2 {
+	font-size: 44px;
+	line-height: 0.94;
+	font-weight: 500;
+	margin: 0 0 24px 0;
+}
+
+h3,
+.h3 {
+	font-size: 28px;
+	line-height: 1.1;
+	font-weight: 500;
+	margin: 0 0 12px 0;
+}
+
+p {
+	font-size: 16px;
+	line-height: 24px;
+	color: #6F6258; /* muted */
+	margin: 0 0 24px 0;
+}
+
+.text-lg {
+	font-size: 18px;
+	line-height: 28px;
+}
+
+.text-sm {
+	font-size: 14px;
+	line-height: 20px;
+}
+
+/* small uppercase label, e.g. "$75 + GST" */
+.label {
+	font-size: 12px;
+	line-height: 16px;
+	font-weight: 600;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: #6F6258;
+}
+
+/* overline above headings, with a thin line on top */
+.overline {
+	display: inline-block;
+	font-size: 12px;
+	line-height: 16px;
+	font-weight: 600;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: #2A211B;
+	border-top: 1px solid #2A211B;
+	padding-top: 10px;
+	margin: 0 0 24px 0;
+}
+
+
+/* -------- BUTTONS -------- */
+
+.button {
+	display: inline-block;
+	padding: 14px 24px;
+	border-radius: 999px;
+	border: 1px solid #2A211B;
+	background-color: #2A211B; /* dark solid */
+	color: #FBF5EC;
+	font-family: "Be Vietnam Pro", sans-serif;
+	font-size: 13px;
+	line-height: 16px;
+	font-weight: 600;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	text-decoration: none;
+	cursor: pointer;
+	transition: background-color 200ms ease, color 200ms ease;
+}
+
+/* the little arrow inside each button */
+.button span {
+	margin-left: 8px;
+}
+
+.button:hover {
+	background-color: #6F6258;
+	border-color: #6F6258;
+}
+
+.button-outline {
+	background-color: transparent;
+	color: #2A211B;
+}
+
+.button-outline:hover {
+	background-color: #2A211B;
+	border-color: #2A211B;
+	color: #FBF5EC;
+}
+
+.button-light {
+	background-color: #FBF5EC;
+	border-color: #FBF5EC;
+	color: #2A211B;
+}
+
+.button-light:hover {
+	background-color: #D9CDBE;
+	border-color: #D9CDBE;
+}
+
+.button-light-outline {
+	background-color: transparent;
+	border-color: #FBF5EC;
+	color: #FBF5EC;
+}
+
+.button-light-outline:hover {
+	background-color: #FBF5EC;
+	border-color: #FBF5EC;
+	color: #2A211B;
+}
+
+.buttons {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin-bottom: 24px;
+}
+
+.text-link {
+	font-size: 13px;
+	line-height: 16px;
+	font-weight: 600;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	text-decoration: none;
+	color: #2A211B;
+}
+
+.text-link:hover {
+	text-decoration: underline;
+}
+
+
+/* -------- UTILITIES -------- */
+
+.u-text-right {
+	text-align: right;
+}
+
+.u-text-kiln {
+	color: #2A211B;
+}
+
+.u-text-cream {
+	color: #FBF5EC;
+}
+
+.u-list-none {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+/* for a <ul> or <ol> that is also a .row: remove bullets but keep the row's negative margin */
+.u-list-row {
+	list-style: none;
+	padding: 0;
+}
+
+.u-mb-0 {
+	margin-bottom: 0;
+}
+
+.u-mb-32 {
+	margin-bottom: 32px;
+}
+
+.u-mb-48 {
+	margin-bottom: 48px;
+}
+
+.u-mb-56 {
+	margin-bottom: 56px;
+}
+
+
+
+/* -------- SECTIONS & BACKGROUNDS -------- */
+
+.section {
+	padding: 84px 0px;
+}
+
+.section-hero {
+	padding: 72px 0px 84px 0px;
+}
+
+.background-bisque {
+	background-color: #F1E7D9;
+}
+
+.background-kiln {
+	background-color: #2A211B;
+	color: #FBF5EC;
+}
+
+.background-kiln h2,
+.background-kiln h3,
+.background-kiln p {
+	color: #FBF5EC;
+}
+
+.background-kiln .overline {
+	color: #FBF5EC;
+	border-color: #FBF5EC;
+}
+
+
+/* -------- IMAGES -------- */
+
+.img-wrap {
+	width: 100%;
+	overflow: hidden;
+}
+
+.u-img-cover {
+	object-fit: cover;
+	width: 100%;
+	height: 100%;
+}
+
+.img-h-280 { height: 280px; }
+.img-h-400 { height: 400px; }
+.img-h-440 { height: 440px; }
+.img-h-460 { height: 460px; }
+.img-h-480 { height: 480px; }
+.img-h-512 { height: 512px; }
+.img-h-520 { height: 520px; }
+.img-h-540 { height: 540px; }
+.img-h-560 { height: 560px; }
+.img-h-600 { height: 600px; }
+
+
+/* -------- NAV -------- */
+
+.nav {
+	background-color: #FBF5EC;
+	border-bottom: 1px solid #D9CDBE;
+	height: 88px;
+	display: flex;
+	align-items: center;
+}
+
+.nav .container {
+	width: 88%;
+}
+
+.logo {
+	font-family: "Archivo Narrow", sans-serif;
+	font-size: 18px;
+	line-height: 20px;
+	font-weight: 600;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	text-decoration: none;
+	color: #2A211B;
+}
+
+.nav-menu {
+	list-style-type: none;
+	padding: 0;
+	margin: 0;
+	display: flex;
+	gap: 32px;
+	justify-content: center;
+	align-items: center;
+}
+
+.nav-menu a {
+	font-size: 13px;
+	line-height: 16px;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	text-decoration: none;
+	color: #2A211B;
+}
+
+.nav-menu a:hover,
+.nav-menu .is-current {
+	text-decoration: underline;
+}
+
+/* the hamburger column comes before the menu in the HTML (for keyboard order),
+   but "order" moves it to the end of the row so the layout looks the same */
+.nav-toggle-col {
+	order: 4;
+}
+
+.hamburger {
+	display: none;
+	width: 32px;
+	padding: 0;
+	background-color: transparent;
+	border: none;
+	cursor: pointer;
+}
+
+.icon-close {
+	display: none;
+}
+
+
+/* -------- NOTICE BAR (Classes + Firing pages) -------- */
+
+.notice {
+	background-color: #6F6258;
+	color: #FBF5EC;
+	padding: 16px 0px;
+}
+
+.notice p {
+	font-size: 12px;
+	line-height: 16px;
+	font-weight: 600;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: #FBF5EC;
+	margin: 0;
+}
+
+.notice .text-link {
+	color: #FBF5EC;
+}
+
+
+/* -------- CARDS -------- */
+
+.card {
+	background-color: #F1E7D9; /* bisque */
+	height: 100%;
+}
+
+.card-body {
+	padding: 24px 24px 28px 24px;
+}
+
+.card-body .label {
+	margin-bottom: 12px;
+}
+
+.card-body p {
+	margin-bottom: 12px;
+}
+
+/* pricing cards on the Classes page */
+.price-card {
+	background-color: #FBF5EC; /* cream */
+	padding: 32px;
+	height: 100%;
+	box-sizing: border-box;
+}
+
+.price-card .label {
+	margin-bottom: 16px;
+}
+
+.price-card h3 {
+	margin-bottom: 16px;
+}
+
+.price {
+	font-size: 44px;
+	line-height: 0.94;
+	font-weight: 500;
+	color: #2A211B;
+	margin: 0 0 4px 0;
+}
+
+.price-card hr {
+	border: none;
+	border-top: 1px solid #D9CDBE;
+	margin: 16px 0px;
+}
+
+.price-card li {
+	color: #2A211B;
+	line-height: 24px;
+	margin-bottom: 10px;
+}
+
+.price-card ul {
+	margin-bottom: 16px;
+}
+
+
+/* -------- STEPS (01, 02, 03, 04) -------- */
+
+.step {
+	border-top: 1px solid #2A211B;
+	padding-top: 24px;
+	height: 100%;
+}
+
+.background-kiln .step {
+	border-color: #FBF5EC;
+}
+
+.step-number {
+	display: block;
+	font-size: 28px;
+	line-height: 1.1;
+	font-weight: 500;
+	color: #6F6258;
+	margin-bottom: 12px;
+}
+
+.background-kiln .step-number {
+	color: #D9CDBE;
+}
+
+
+/* -------- LIST ROWS (schedule + firing types) -------- */
+
+.list-rows {
+	border-top: 1px solid #D9CDBE;
+}
+
+.list-rows li {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 16px;
+	padding: 18px 0px;
+	border-bottom: 1px solid #D9CDBE;
+}
+
+.list-rows .list-title {
+	font-size: 18px;
+	line-height: 28px;
+	color: #2A211B;
+}
+
+.list-rows .list-detail {
+	font-size: 16px;
+	line-height: 24px;
+	color: #6F6258;
+	text-align: right;
+}
+
+
+/* -------- TIPS LIST (Before you come) -------- */
+
+.tips {
+	border-bottom: 1px solid #D9CDBE;
+}
+
+.tips li {
+	border-top: 1px solid #D9CDBE;
+	padding: 16px 0px;
+}
+
+.tips h3 {
+	font-size: 13px;
+	line-height: 16px;
+	font-weight: 600;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	margin: 0 0 6px 0;
+}
+
+.tips p {
+	margin: 0;
+}
+
+
+/* -------- FAQ -------- */
+
+.faq-list {
+	border-bottom: 1px solid #D9CDBE;
+}
+
+.faq-item {
+	border-top: 1px solid #D9CDBE;
+	padding: 24px 0px;
+}
+
+.faq-item h3 {
+	margin-bottom: 8px;
+}
+
+.faq-item p {
+	margin: 0;
+}
+
+
+/* -------- STATS (About) -------- */
+
+.stat {
+	border-top: 1px solid #2A211B;
+	padding-top: 24px;
+}
+
+.stat-number {
+	font-size: 55px;
+	line-height: 1.13;
+	font-weight: 500;
+	letter-spacing: -0.04em;
+	color: #2A211B;
+	margin: 0 0 8px 0;
+}
+
+
+/* -------- VISIT INFO (About) -------- */
+
+.visit-list li {
+	margin-bottom: 16px;
+}
+
+.visit-list .label {
+	display: block;
+	margin-bottom: 4px;
+}
+
+.visit-list p {
+	color: #2A211B;
+	margin: 0;
+}
+
+.map {
+	border: 1px dashed #6F6258;
+	background-color: #D9CDBE;
+}
+
+
+/* -------- GALLERY (Home) -------- */
+
+.slide p {
+	margin: 12px 0 0 0;
+}
+
+
+/* -------- FORM (Firing page) -------- */
+
+.contact-form {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 16px 24px;
+}
+
+.form-field label {
+	display: block;
+	font-size: 16px;
+	line-height: 24px;
+	color: #2A211B;
+	margin-bottom: 8px;
+}
+
+.form-field-full {
+	grid-column: 1 / 3;
+}
+
+.input {
+	display: block;
+	width: 100%;
+	height: 48px;
+	padding: 0px 14px;
+	background-color: #FFFFFF;
+	border: 1px solid #D9CDBE;
+	border-radius: 4px;
+	color: #2A211B;
+	box-sizing: border-box;
+}
+
+.input:hover {
+	border-color: #6F6258;
+}
+
+.text-area {
+	height: 160px;
+	padding: 12px 14px;
+}
+
+
+/* -------- FOOTER -------- */
+
+footer {
+	background-color: #2A211B;
+	color: #FBF5EC;
+	padding: 80px 0px 32px 0px;
+}
+
+footer .logo {
+	display: inline-block;
+	color: #FBF5EC;
+	margin-bottom: 20px;
+}
+
+footer p {
+	color: #FBF5EC;
+	max-width: 400px;
+	margin-bottom: 20px;
+}
+
+.footer-heading {
+	display: block;
+	font-size: 12px;
+	line-height: 16px;
+	font-weight: 600;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: #D9CDBE;
+	margin-bottom: 12px;
+}
+
+.footer-list li {
+	font-size: 16px;
+	line-height: 24px;
+	margin-bottom: 12px;
+}
+
+.footer-list a {
+	color: #FBF5EC;
+	text-decoration: none;
+}
+
+.footer-list a:hover {
+	text-decoration: underline;
+}
+
+.wordmark {
+	font-size: 10.2vw; /* grows and shrinks with the screen width */
+	line-height: 0.95;
+	font-weight: 500;
+	letter-spacing: -0.05em;
+	color: #FBF5EC;
+	max-width: none;
+	margin: 56px 0px;
+}
+
+/* on very wide screens the container stops growing, so the wordmark stops too */
+@media screen and (min-width: 1600px) {
+
+	.wordmark {
+		font-size: 160px;
+	}
+
+}
+
+.legal {
+	display: flex;
+	justify-content: space-between;
+	gap: 16px;
+	border-top: 1px solid #FBF5EC;
+	padding-top: 20px;
+	font-size: 12px;
+	line-height: 16px;
+	font-weight: 600;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+}
+
+.legal p {
+	font-size: 12px;
+	line-height: 16px;
+	margin: 0;
+	max-width: none;
+}
+
+
+/* ------------------- */
+/* ----- MOBILE ------ */
+/* ------------------- */
+
+@media screen and (max-width: 478px) {
+
+	h1,
+	.h1 {
+		font-size: 40px;
+	}
+
+	h2,
+	.h2 {
+		font-size: 34px;
+		line-height: 1;
+	}
+
+	h3,
+	.h3 {
+		font-size: 24px;
+	}
+
+	.text-lg {
+		font-size: 17px;
+		line-height: 26px;
+	}
+
+	.section {
+		padding: 56px 0px;
+	}
+
+	.section-hero {
+		padding: 40px 0px 56px 0px;
+	}
+
+	.u-sm-none {
+		display: none;
+	}
+
+	.u-mb-56,
+	.u-mb-48 {
+		margin-bottom: 32px;
+	}
+
+	/* when columns stack, row-gap puts space between the lines (not after the last one) */
+	.row {
+		row-gap: 32px;
+	}
+
+	.u-text-right {
+		text-align: left;
+	}
+
+	/* images get shorter on a phone */
+	.img-h-400,
+	.img-h-440,
+	.img-h-460,
+	.img-h-480,
+	.img-h-512,
+	.img-h-520,
+	.img-h-540,
+	.img-h-560,
+	.img-h-600 {
+		height: 300px;
+	}
+
+	.img-h-280 {
+		height: 220px;
+	}
+
+	/* NAV + HAMBURGER */
+
+	.nav {
+		height: 72px;
+	}
+
+	.hamburger {
+		display: block;
+		margin-left: auto;
+		position: relative;
+		z-index: 10;
+	}
+
+	.nav-menu {
+		position: fixed;
+		inset: 0;
+		z-index: 5;
+		flex-direction: column;
+		gap: 32px;
+		background-color: #2A211B;
+		transform: translateY(-100%);
+		visibility: hidden;
+		transition: transform 300ms ease, visibility 300ms ease;
+	}
+
+	.nav-menu a {
+		color: #FBF5EC;
+		font-size: 20px;
+		line-height: 24px;
+	}
+
+	.nav-menu.is-open {
+		transform: translateY(0);
+		visibility: visible;
+	}
+
+	/* when the menu is open the icon turns into an X (cream on dark) */
+	.hamburger[aria-expanded="true"] .icon-open {
+		display: none;
+	}
+
+	.hamburger[aria-expanded="true"] .icon-close {
+		display: block;
+	}
+
+	/* NOTICE BAR stacks */
+
+	.notice .row {
+		gap: 8px;
+	}
+
+	/* LIST ROWS stack the detail under the title */
+
+	.list-rows li {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 4px;
+	}
+
+	.list-rows .list-detail {
+		text-align: left;
+	}
+
+	/* FORM becomes one column */
+
+	.contact-form {
+		grid-template-columns: 1fr;
+	}
+
+	.form-field-full {
+		grid-column: 1 / 2;
+	}
+
+	/* STATS */
+
+	.stat-number {
+		font-size: 44px;
+	}
+
+	/* FOOTER */
+
+	footer {
+		padding: 56px 0px 24px 0px;
+	}
+
+	.wordmark {
+		margin: 24px 0px 32px 0px;
+	}
+
+	.legal {
+		flex-direction: column;
+		gap: 8px;
+	}
+
+}
